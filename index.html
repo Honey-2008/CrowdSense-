@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrowdSense | Location Selection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">CrowdSense</div>
+    <p>Choose a place and check community crowd reports</p>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h1>Find a location</h1>
+      <p class="muted">Search for any city, bus stand, railway station, market, or public place.</p>
+      <form id="searchForm" class="search-form">
+        <input id="locationInput" type="search" placeholder="Example: Kurnool Bus Stand" autocomplete="off" required>
+        <button type="submit">Search</button>
+      </form>
+      <p id="searchStatus" class="status" aria-live="polite"></p>
+      <div id="results" class="results" aria-label="Location search results"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Selected location</h2>
+      <p id="selectedLocation" class="selected-location">No location selected yet.</p>
+
+      <div class="crowd-card">
+        <span class="muted">Latest community report</span>
+        <strong id="crowdLevel">No recent report</strong>
+        <small id="reportTime">Search and select a location to view its report.</small>
+      </div>
+
+      <h3>Submit a crowd report</h3>
+      <p class="muted">Choose the crowd level you observe at the selected place.</p>
+      <div class="level-buttons">
+        <button type="button" class="level-low" data-level="Low">Low</button>
+        <button type="button" class="level-moderate" data-level="Moderate">Moderate</button>
+        <button type="button" class="level-high" data-level="High">High</button>
+      </div>
+      <p id="reportStatus" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="notice">
+      <strong>Important:</strong> CrowdSense does not automatically detect live crowd density.
+      Crowd levels come only from reports saved in this browser. Reports are not shared with
+      other users. If no report exists, the app displays “No recent report” instead of guessing.
+    </section>
+  </main>
+
+  <footer>CrowdSense · Community awareness project</footer>
+  <script src="script.js"></script>
+</body>
+</html>

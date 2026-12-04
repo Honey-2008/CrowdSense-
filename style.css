@@ -1,0 +1,144 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background: #f2f5fa;
+}
+
+.header {
+  background: #173653;
+  color: white;
+  padding: 24px 6%;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.header p {
+  margin: 0;
+  color: #d8e5f1;
+}
+
+.container {
+  width: min(850px, 92%);
+  margin: 26px auto;
+}
+
+.panel, .notice {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 18px rgba(23, 54, 83, 0.07);
+}
+
+h1, h2 { margin-top: 0; }
+h1 { font-size: 25px; }
+
+.muted {
+  color: #667085;
+  line-height: 1.5;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+
+.search-form button { background: #1769aa; }
+
+.status {
+  min-height: 20px;
+  margin: 10px 0 0;
+  color: #1769aa;
+}
+
+.results {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.result-item {
+  text-align: left;
+  background: #f5f8fc;
+  color: #1d3550;
+  border: 1px solid #dce5ef;
+  padding: 12px;
+  line-height: 1.4;
+}
+
+.result-item:hover { background: #e9f2fb; }
+
+.selected-location {
+  padding: 13px;
+  background: #edf5fc;
+  border-radius: 9px;
+  color: #1769aa;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.crowd-card {
+  display: grid;
+  gap: 8px;
+  border: 1px solid #e1e7ef;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 16px 0 22px;
+}
+
+.crowd-card strong { font-size: 23px; }
+.crowd-card small { color: #667085; }
+
+.level-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.level-buttons button { min-width: 105px; }
+.level-low { background: #198754; }
+.level-moderate { background: #d58a00; }
+.level-high { background: #c43d4b; }
+
+.notice {
+  border-left: 4px solid #d58a00;
+  line-height: 1.55;
+  color: #596273;
+}
+
+footer {
+  text-align: center;
+  color: #718096;
+  padding: 18px;
+  font-size: 13px;
+}
+
+@media (max-width: 540px) {
+  .search-form { flex-direction: column; }
+  .level-buttons button { flex: 1; }
+}
